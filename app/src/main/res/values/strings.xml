@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">RZ Sensi V3</string>
+    <string name="tagline">Worldwide Sensitivity &amp; Aim Calibration Engine</string>
+    <string name="nav_dashboard">Home</string>
+    <string name="nav_generator">Sensi</string>
+    <string name="nav_devices">Devices</string>
+    <string name="nav_calibration">Calibrate</string>
+    <string name="nav_tools">Tools</string>
+    <string name="disclaimer_sensitivity">Sensitivity values are tailored mathematical baselines for your display, DPI, and playstyle. Practice and aim calibration refine muscle memory—no software guarantees headshots.</string>
+    <string name="disclaimer_booster">Safe performance guidance only. RZ Sensi V3 never modifies Free Fire game files, bypasses Android security, or alters system settings silently.</string>
+</resources>

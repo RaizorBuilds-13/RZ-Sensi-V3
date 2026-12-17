@@ -1,0 +1,6 @@
+{
+  "name": "RZ Sensi V3",
+  "description": "Worldwide Free Fire sensitivity generator, DPI intelligence, aim calibration, and safe device performance assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
